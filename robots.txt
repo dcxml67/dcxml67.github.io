@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dcxml67.github.io/sitemap.xml
